@@ -4,11 +4,18 @@
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>Chat with Kesande</title>
+            <script src="https://unpkg.com/@emailjs/browser@4/dist/email.min.js"></script>
+            
             <link rel="stylesheet" href="/styles.css">
         </head>
         <body>
+            <video muted autoplay loop id="bgVideo">
+                <source src="/assets/mia.mp4" type="video/mp4">
+            </video>
+
+            <div id="vidOverlay"></div>
             <div class="container">
-                <h1 id="question">Hey Liz,lets watch a movie one of these days?</h1>
+                <h1 id="question">Will u be my girlfriend? </h1>
                 <div class="btn_container">
                     <button id="noBtn">No</button>
                     <button id="yesBtn">Yes</button>
@@ -16,7 +23,10 @@
             </div>
 
             <audio id="song">
-                <source src="/assets/01 Wine Slow.mp3">
+                <source src="/assets/sands trimmed.mp3">
+            </audio>
+            <audio id="sadsong">
+                <source src="/assets/sandsong.mp3">
             </audio>
 
             <script src="/script.js"></script>
